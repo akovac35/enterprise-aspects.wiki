@@ -1,0 +1,13 @@
+enterprise-aspects is an AOP Java library containing a collection of AspectJ aspects for typical small to medium enterprise application requirements. The focus is on
+* aspect performance,
+* developer productivity,
+* build dependency minimization.
+
+The following aspects are available:
+* [TracingAspect](TracingAspect),
+* [RetryAspect](RetryAspect),
+* ...
+
+Refer to the [Aspect execution order](Aspect-execution-order) page to understand and modify aspect execution order.
+
+
