@@ -1,6 +1,6 @@
 The `TracingAspect` is designed for aspect extension based tracing concern implementation.
 
-Where logging provides an overview to a discrete, event-triggered log, tracing encompasses a much wider, continuous view of an application. The goal of tracing is to following a program's flow and data progression.
+Where logging provides an overview to a discrete, event-triggered log, tracing encompasses a much wider, continuous view of an application. The goal of tracing is to follow program's flow and data progression.
 
 Main aspect design features are:
 
