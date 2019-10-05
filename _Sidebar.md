@@ -4,4 +4,4 @@
   * [TracingAspect](TracingAspect)
   * [RetryAspect](RetryAspect)
   * [Aspect execution order](Aspect-execution-order)
-  * [References](References)
+* [References](References)
