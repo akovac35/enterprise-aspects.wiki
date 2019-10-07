@@ -5,11 +5,11 @@ Where logging provides an overview to a discrete, event-triggered log, tracing e
 Main aspect design features are:
 
  * one statically instantiated named logger instance per class, used without list or array search,
- * entry/exit trace with included input parameters and return value,
+ * entry/return trace with included input parameters and return value,
  * minimal performance impact when tracing is not enabled,
  * minimal development effort to support tracing in custom code.
 
-To enable entry/exit and other type of tracing in custom code, extend this aspect as follows:
+To enable entry/return and other type of tracing in custom code, extend this aspect as follows:
 
 ```java
 import com.github.akovac35.enterprise.aspects.tracing.TracingAspect;
@@ -39,7 +39,7 @@ public aspect TracingAspectImpl extends TracingAspect pertypewithin(com.github.a
 	*/
 }
 ```
-Define the `traceableCode` pointcut value as per example to include packages, classes or methods to be included or excluded for entry/exit tracing. The aspect already contains the necessary filters to include constructors and static initializers and exclude internal and common code (`toString`, `getClass`, ...).
+Define the `traceableCode` pointcut value as per example to include packages, classes or methods to be included or excluded for entry/return tracing. The aspect already contains the necessary filters to include constructors and static initializers and exclude internal and common code (`toString`, `getClass`, ...).
 
 For in-method tracing, use `TracingHelper`, for example:
 ```java
@@ -54,7 +54,7 @@ TracingHelper.fine("Doing something.", testObject, correlationString);
 The following `java.util.logging.Level` equivalent logging levels are available:
 * `TracingHelper.severe|warning|info`,
 * `TracingHelper.fine` - FINE logging level is generally used for debugging when enabling higher logging levels would be prohibitive,
-* `TracingHelper.finer` - FINER logging level is generally used for printing method entry/exit, input parameters and return value,
+* `TracingHelper.finer` - FINER logging level is generally used for printing method entry/return, input parameters and return value,
 * `TracingHelper.finest` - FINEST logging level is generally used for debugging.
 
 Calls to `TracingHelper` are replaced with named logger invocation. Trace example:
