@@ -1,0 +1,3 @@
+Developing in Eclipse can either rely on Maven cycle, AJDT (for incremental updates), or both. To use both Maven and AJDT in Eclipse, start a new Maven project, then right click on it -> Configure -> Convert to AspectJ Project. AJDT must be installed. This will allow your project to be built with both Maven and Eclipse tools (Project -> Build Automatically). This is especially useful for developing web projects on application servers capable of reloading updated class files.
+
+Testing with AJDT, no problems were found with debugging advised code.
