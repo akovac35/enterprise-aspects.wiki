@@ -4,7 +4,7 @@ Where logging provides an overview to a discrete, event-triggered log, tracing e
 
 Main aspect design features are:
 
- * one statically instantiated named logger instance per class, used without list or array search,
+ * one statically instantiated named logger instance per class, used directly and without list or array search,
  * entry/return trace with included input parameters and return value,
  * minimal performance impact when tracing is not enabled,
  * minimal development effort to support tracing in custom code.
