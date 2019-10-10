@@ -1,0 +1,2 @@
+The following content is related to the project:
+* [Automating tracing concern implementation in enterprise Java applications](https://developer.ibm.com/recipes/tutorials/automating-tracing-concern-implementation-in-enterprise-java-applications/)
