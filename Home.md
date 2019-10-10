@@ -8,6 +8,6 @@ The following aspects are available:
 * [RetryAspect](RetryAspect),
 * ...
 
-Refer to the [Aspect execution order](Aspect-execution-order) page to understand and modify aspect execution order.
+Refer to the [Aspect execution order](Aspect-execution-order) page to understand and modify aspect execution order. Finally, additional information is available in [Related content](Related-content) and [References](References) pages.
 
 
