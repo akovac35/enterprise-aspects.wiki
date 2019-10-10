@@ -8,6 +8,6 @@ The following aspects are available:
 * [RetryAspect](RetryAspect),
 * ...
 
-Refer to the [Aspect execution order](Aspect-execution-order) page to understand and modify aspect execution order. Refer to [Eclipse development](Eclipse-development) page for information about developing and debugging in Eclipse.  Finally, additional information is available in [Related content](Related-content) and [References](References) pages.
+Refer to the [Aspect execution order](Aspect-execution-order) page to understand and modify aspect execution order. Refer to the [Eclipse development](Eclipse-development) page for information about developing and debugging in Eclipse.  Finally, additional information is available in [Related content](Related-content) and [References](References) pages.
 
 
